@@ -2,16 +2,16 @@ Welcome to the MySQL wiki!
 
 # This page has solutions of basic MySQL questions
 
-  > STATION
->     +-------------+------------+
->     | Field       |   Type     |
->     +-------------+------------+
->     | ID          | INTEGER    |
->     | CITY        | VARCHAR(21)|
->     | STATE       | VARCHAR(2) |
->     | LAT_N       | NUMERIC    |
->     | LONG_W      | NUMERIC    |
->     +-------------+------------+ 
+  `STATION
+     +-------------+------------+
+     | Field       |   Type     |
+     +-------------+------------+
+     | ID          | INTEGER    |
+     | CITY        | VARCHAR(21)|
+     | STATE       | VARCHAR(2) |
+     | LAT_N       | NUMERIC    |
+     | LONG_W      | NUMERIC    |
+     +-------------+------------+ ` 
 
 1) Let NUM be no. of cities and NUM unique be no. of unique cities, then write a query to print the value of NUM - NUMunique
     
