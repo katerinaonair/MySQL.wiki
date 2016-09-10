@@ -38,3 +38,24 @@ Welcome to the MySQL wiki!
 5) Query the list of CITY names from STATION which have vowels (i.e., a, e, i, o, and u) as both their first and last characters. Your result cannot contain duplicates.
     
     SELECT DISTINCT CITY FROM STATION WHERE REGEXP_LIKE(LOWER(city), '.[aeiou]$') AND REGEXP_LIKE(LOWER(city), '^[aeiou].') ORDER BY CITY;
+
+6) Query the list of CITY names from STATION that do not start with vowels. Your result cannot contain duplicates.
+    
+     SELECT DISTINCT CITY FROM STATION WHERE NOT REGEXP_LIKE(LOWER(city), '^[aeiou].') ORDER BY CITY;
+
+7) Query the list of CITY names from STATION that either do not start with vowels or do not end with vowels. Your result cannot contain duplicates.
+
+    SELECT DISTINCT city
+    FROM station
+    WHERE REGEXP_LIKE(LOWER(city), '(^[^aeiou].|.*[^aeiou]$)')
+    ORDER BY CITY;
+
+8) Query the list of CITY names from STATION that do not start with vowels and do not end with vowels. Your result cannot contain duplicates.
+
+    SELECT DISTINCT CITY
+    FROM STATION
+    WHERE (NOT (CITY LIKE 'A%' OR CITY LIKE 'E%' OR CITY LIKE 'I%' OR CITY LIKE 'O%' OR CITY LIKE 'U%')) 
+	   AND 
+	  (NOT (CITY LIKE '%a' OR CITY LIKE '%e' OR CITY LIKE '%i' OR CITY LIKE '%o' OR CITY LIKE '%u'))
+    ORDER BY CITY;
+
